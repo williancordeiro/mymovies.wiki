@@ -8,5 +8,5 @@ Além disso, é uma ótima forma de recordar os melhores momentos envolvendo aqu
 
 
 Saiba mais abaixo:
-1. Descrição
+1. [Descrição](https://github.com/williancordeiro/mymovies/wiki/1-%E2%80%90-Descri%C3%A7%C3%A3o-do-projeto)
 2. Mantenedores
