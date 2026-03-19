@@ -6,3 +6,6 @@ Aquele filme que você vê... Acha legal... Mas quando vai assistir... _nem o no
 
 Além disso, é uma ótima forma de recordar os melhores momentos envolvendo aquela sessão de filme e pipoca com a galera.
 
+Saiba mais abaixo:
+1. Descrição
+2. Mantenedores
