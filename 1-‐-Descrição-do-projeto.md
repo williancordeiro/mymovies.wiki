@@ -6,14 +6,23 @@ MyMovies tem uma temática diretamente ligada aos filmes. A ideia geral é ajuda
 
 MyMovies pode ser vista como uma rede social para aqueles que compartilham um grande interesse por filmes. Trazendo interação entre usuários, avaliações e recomendações.
 
-## Descrição do sistema
-O sistema apresenta, para o usuário, em suas funcionalidades fundamentais:
-* Criar uma conta de forma simples;
-* Ver o catalogo de filmes:
-  * Salvar o filme para assistir e marca-lo como assistido;
-  * Criar comentários sobre o filme;
-  * Marcar os amigos para poderem assistir juntos;
-  * Postar fotos para relembrar sobre o dia em que assistiram;
+## Descrição do sistema  
+O sistema apresenta, para o usuário, as seguintes funcionalidades fundamentais:  
+
+- Criar uma conta de forma simples;  
+- Visualizar o catálogo de filmes:  
+  - Salvar filmes para assistir e marcá-los como assistidos;  
+  - Criar comentários sobre os filmes;  
+  - Marcar amigos para assistirem juntos;  
+  - Postar fotos para relembrar o dia em que assistiram.  
+
+O sistema utilizará uma API que disponibilizará o catálogo de filmes para o usuário final, como a The Movie Database (a equipe ainda está avaliando qual será a melhor API a ser utilizada).  
+
+O administrador terá o papel de moderador do sistema como um todo, podendo:  
+
+- Remover comentários que comprometam a convivência no site;  
+- Apagar imagens e eventos criados pelos usuários;  
+- Excluir contas de usuários.  
 
 ## Impacto Esperado
 Impacto aqui...
