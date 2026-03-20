@@ -16,7 +16,8 @@ O sistema apresenta, para o usuário, as seguintes funcionalidades fundamentais:
   - Marcar amigos para assistirem juntos;  
   - Postar fotos para relembrar o dia em que assistiram.  
 
-O sistema utilizará uma API que disponibilizará o catálogo de filmes para o usuário final, como a [The Movie Database](https://developer.themoviedb.org/docs/getting-started) (a equipe ainda está avaliando qual será a melhor API a ser utilizada).  
+O sistema utilizará uma API que disponibilizará o catálogo de filmes para o usuário final, como a [The Movie Database](https://developer.themoviedb.org/docs/getting-started)
+(a equipe ainda está avaliando qual será a melhor API a ser utilizada).  
 
 O administrador terá o papel de moderador do sistema como um todo, podendo:  
 
