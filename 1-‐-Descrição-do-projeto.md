@@ -29,6 +29,8 @@ O administrador terá o papel de moderador do sistema como um todo, podendo:
 Com o My Movies espera-se que os usuários possam utilizar o mesmo para avaliar filmes já vistos, adicionando notas e comentários de suas experiencias, além disso o projeto espera também facilitar encontros entre os usuários para assistir a filmes ainda não vistos, além de criar momentos de de convívio entre a comunidade de entusiastas em cinema.
 
 ## Requisitos Técnicos
+O My Movies será desenvolvido utilizando as seguintes tecnologias:
+
 * Docker e Docker Compose
 * PHP
 * Angular
