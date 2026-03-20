@@ -30,7 +30,7 @@ Com o My Movies espera-se que os usuários possam utilizar o mesmo para avaliar 
 
 ## Requisitos Técnicos
 * Docker e Docker Compose
-PHP
-Angular
-Tailwind
-MariaDB
+* PHP
+* Angular
+* Tailwind
+* MariaDB
