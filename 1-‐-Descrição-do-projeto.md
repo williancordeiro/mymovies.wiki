@@ -36,3 +36,4 @@ O My Movies será desenvolvido utilizando as seguintes tecnologias:
 * Angular
 * Tailwind
 * MariaDB
+* API TMDB (The Movies DataBase)
