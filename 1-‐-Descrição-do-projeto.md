@@ -1,5 +1,5 @@
 ## Vídeo de apresentação
-youtube.com
+[Tema e descrição do projeto](https://youtu.be/b4eRdfM2KG8)
 
 ## Tema do sistema
 MyMovies tem uma temática diretamente ligada aos filmes. A ideia geral é ajudar aqueles que precisam de uma forma fácil e prática de salvar informações sobre seus títulos favoritos, desde filmes que pretendem assistir até obras que já assistiram, além de trazer locais para comentários e momentos especiais relacionados a essas experiências.
