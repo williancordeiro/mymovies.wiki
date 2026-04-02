@@ -4,7 +4,7 @@ link vai ficar aqui
 
 ## Os diagramas de atividade
 
-![EntrarNoSistema](https://github.com/user-attachments/assets/428aeaa2-db2f-43d4-bd9a-b91fab616598)
+![EntrarNoSistema1](https://github.com/user-attachments/assets/24b2c22e-1893-4561-99e8-a4db39ec1df1)
 
 ![AvaliacaoDoFilme](https://github.com/user-attachments/assets/1ade6012-94c3-463e-a073-5fd38a4cccbe)
 
