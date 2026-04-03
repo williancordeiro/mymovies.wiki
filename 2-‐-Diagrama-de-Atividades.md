@@ -4,6 +4,12 @@
 
 ## Os diagramas de atividade
 
+Dentro do contexto do sistema _MyMovies_, os diagramas de atividades foram utilizados para ilustrar o funcionamento de algumas das principais interações realizadas pelos usuários dentro do sistema.
+
+Nesta seção são apresentados três diagramas de atividades que representam funcionalidades centrais do sistema:
+- A avaliação de filmes pelos usuários;
+- A utilização da seção de comentários;
+- A criação e gerenciamento de listas de filmes.
 
 ### Usuário faz a avaliação do Filme
 ![AvaliacaoDoFilme](https://github.com/user-attachments/assets/1ade6012-94c3-463e-a073-5fd38a4cccbe)
