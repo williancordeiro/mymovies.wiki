@@ -13,8 +13,7 @@ Nesta seção são apresentados três diagramas de atividades que representam fu
 - A criação e gerenciamento de listas de filmes.
 
 ### Usuário faz a avaliação do Filme
-![AvaliacaoFilme](https://github.com/user-attachments/assets/a9e5d0d8-49d2-44d4-957f-f206135ec932)
-
+![AvaliacaoFilme](https://github.com/user-attachments/assets/d204f4b9-0189-4426-8ff5-b845bedd46a3)
 
 
 ### Usuário usa a sessão de Comentários
