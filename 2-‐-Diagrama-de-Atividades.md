@@ -1,6 +1,6 @@
 ## Vídeo explicativo
 
-[Link vai ficar aqui](url)
+[Link para o video no youtube](https://youtu.be/fOfJOEwIPyw)
 
 ## Os diagramas de atividade
 
