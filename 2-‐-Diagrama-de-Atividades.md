@@ -17,7 +17,10 @@ Nesta seção são apresentados três diagramas de atividades que representam fu
 
 
 ### Usuário usa a sessão de Comentários
-![SeccaoDeComentarios](https://github.com/user-attachments/assets/449dc96d-17d6-4a74-aa0c-c1dac318aa8c)
+
+Esse diagrama representa o usuário criando um comentário na sessão de um filme, cada comentário passa por uma validação que determina se o comentário viola ou não a diretriz de conteúdo ofensivo, abusivo ou ilegal através de uma black-list com palavras que são consideradas impróprias ou indevidas.
+![Comentarios](https://github.com/user-attachments/assets/a7c87816-91ff-422c-a351-f0190de38dc7)
+
 
 ### Usuário usa a funcionalidades de lista
 
