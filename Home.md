@@ -10,4 +10,5 @@ Além disso, é uma ótima forma de recordar os melhores momentos envolvendo aqu
 Saiba mais abaixo:
 1. [Descrição](https://github.com/williancordeiro/mymovies/wiki/1-%E2%80%90-Descri%C3%A7%C3%A3o-do-projeto)
 2. [Diagramas de Atividades](https://github.com/williancordeiro/mymovies/wiki/2-%E2%80%90-Diagrama-de-Atividades)
-3. [Mantenedores](https://github.com/williancordeiro/mymovies/wiki/2-%E2%80%90-Mantenedores)
+3. [Modelagem do Banco de Dados](https://github.com/williancordeiro/mymovies/wiki/3-%E2%80%90-Modelagem-do-Banco-de-Dados)
+4. [Mantenedores](https://github.com/williancordeiro/mymovies/wiki/2-%E2%80%90-Mantenedores)
