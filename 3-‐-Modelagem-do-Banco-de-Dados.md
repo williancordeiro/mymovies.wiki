@@ -2,6 +2,6 @@ O nosso banco de dados foi projetado para armazenar informações do usuários, 
 
 ## Diagrama do Banco
 
-<img width="6096" height="3308" alt="db" src="https://github.com/user-attachments/assets/5f0af08d-c6dd-4341-b77f-116e69c0741b" />
+<img width="auto" height="auto" alt="db" src="https://github.com/user-attachments/assets/5f0af08d-c6dd-4341-b77f-116e69c0741b" />
 
 ## Descrição das Tabelas
