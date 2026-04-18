@@ -2,7 +2,7 @@ O nosso banco de dados foi projetado para armazenar informações do usuários, 
 
 ## Diagrama do Banco
 
-<img width="auto" height="auto" alt="db" src="https://github.com/user-attachments/assets/5f0af08d-c6dd-4341-b77f-116e69c0741b" />
+<img width="1920" height="956" alt="my-movies-database_2026-04-18T22_00_59 428Z" src="https://github.com/user-attachments/assets/59f5064b-7628-4253-b62d-a53a6a4254d7" />
 
 ## Descrição das Tabelas
 
