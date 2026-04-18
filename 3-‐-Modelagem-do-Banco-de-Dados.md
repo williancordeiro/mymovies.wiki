@@ -125,3 +125,24 @@ Tabela responsável por associar filmes às listas criadas pelos usuários.
 - Pertence a uma lista.
 - Referencia um filme.
 - Representa um relacionamento **N:N entre listas e filmes**.
+
+### Tabela: comments
+
+Armazena os comentários feitos pelos usuários sobre filmes.  
+Essa tabela permite que os usuários compartilhem opiniões ou observações sobre um determinado filme.
+
+| Campo | Tipo | Descrição |
+|------|------|-----------|
+| id | INTEGER (PK) | Identificador único do comentário |
+| user_id | INTEGER (FK) | Usuário que realizou o comentário |
+| movie_id | INTEGER (FK) | Filme ao qual o comentário está associado |
+| comment | TEXT | Conteúdo textual do comentário |
+| created_at | TIMESTAMP | Data de criação do comentário |
+| updated_at | TIMESTAMP | Data da última atualização do comentário |
+
+**Relacionamentos**
+
+- Cada comentário pertence a **um usuário**.
+- Cada comentário está associado a **um filme**.
+- Um usuário pode realizar **vários comentários**.
+- Um filme pode possuir **vários comentários**.
