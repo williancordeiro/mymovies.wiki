@@ -138,6 +138,7 @@ Essa tabela permite que os usuários compartilhem opiniões ou observações sob
 | movie_id | INTEGER (FK) | Filme ao qual o comentário está associado |
 | comment | TEXT | Conteúdo textual do comentário |
 | created_at | TIMESTAMP | Data de criação do comentário |
+| updated_at | TIMESTAMP | Data da ultima atualização do comentário |
 
 **Relacionamentos**
 
