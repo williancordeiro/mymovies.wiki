@@ -1,5 +1,6 @@
 ## Video explicativo
 
+
 O nosso banco de dados foi projetado para armazenar informações do usuários, filmes, avaliações e listas personalizadas criadas. Ele permite que o usúario registre filmes favoritos, crie listas de filmes e avalie filmes.
 
 ## Diagrama do Banco
