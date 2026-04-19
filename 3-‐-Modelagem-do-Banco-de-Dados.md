@@ -1,6 +1,6 @@
 ## Video explicativo
 
-Link para o video no youtube](https://youtu.be/El_76hlp8YI)
+[Link para o video no youtube](https://youtu.be/El_76hlp8YI)
 
 O nosso banco de dados foi projetado para armazenar informações do usuários, filmes, avaliações e listas personalizadas criadas. Ele permite que o usúario registre filmes favoritos, crie listas de filmes e avalie filmes.
 
