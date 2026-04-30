@@ -6,7 +6,7 @@ O nosso banco de dados foi projetado para armazenar informações do usuários, 
 
 ## Diagrama do Banco
 
-<img width="6096" height="3348" alt="my-movies-database_2026-04-30T02_12_56 205Z" src="https://github.com/user-attachments/assets/ccc44159-cadf-463d-982c-a47689e2f251" />
+<img width="1200" alt="my-movies-database_2026-04-30T02_12_56 205Z" src="https://github.com/user-attachments/assets/ccc44159-cadf-463d-982c-a47689e2f251" />
 
 ## Descrição das Tabelas
 
@@ -20,19 +20,19 @@ Armazena as informações dos usuários do sistema.
 | username | VARCHAR(64) | Nome de usuário |
 | email | VARCHAR(64) | Email do usuário |
 | password | VARCHAR(255) | Senha criptografada |
-| admin | DECIMAL(1) | Indica se o usuário possui privilégios administrativos |
-| created_at | TIMESTAMP | Data de criação do usuário |
+| is_admin | BOOLEAN | Indica se o usuário possui privilégios administrativos |
+| created_at | TIMESTAMP | Data de criação |
 | updated_at | TIMESTAMP | Data da última atualização |
 
-**Relacionamentos**
-
-- Um usuário pode possuir vários filmes favoritos.
-- Um usuário pode avaliar vários filmes.
-- Um usuário pode criar várias listas de filmes.
+**Uso no sistema:**
+- `id`: usado para relacionar com listas, avaliações, comentários e favoritos  
+- `username`, `email`, `password`: usados no login/autenticação  
+- `is_admin`: controle de acesso (área administrativa)  
+- `created_at`, `updated_at`: auditoria básica do usuário  
 
 ---
 
-### Tabela: movie
+### Tabela: movies
 
 Armazena informações sobre os filmes disponíveis no sistema.
 
@@ -40,113 +40,117 @@ Armazena informações sobre os filmes disponíveis no sistema.
 |------|------|-----------|
 | id | INTEGER (PK) | Identificador único do filme |
 | title | VARCHAR(100) | Título do filme |
-| score | FLOAT | Nota média ou pontuação geral do filme |
+| score | FLOAT | Nota média do filme |
+| created_at | TIMESTAMP | Data de criação |
+| updated_at | TIMESTAMP | Data da última atualização |
 
-**Relacionamentos**
-
-- Um filme pode ser favoritado por vários usuários.
-- Um filme pode possuir várias avaliações.
-- Um filme pode aparecer em várias listas de usuários.
+**Uso no sistema:**
+- `id`: referência para avaliações, comentários, favoritos e listas  
+- `title`: exibido na interface (cards, listas, detalhes)  
+- `score`: exibição de nota média do filme  
+- `timestamps`: controle interno de sincronização/dados  
 
 ---
 
 ### Tabela: favorite_movies
 
-Tabela responsável por armazenar os filmes favoritos de cada usuário.
+Relaciona usuários e filmes favoritos.
 
 | Campo | Tipo | Descrição |
 |------|------|-----------|
-| id | INTEGER (PK) | Identificador do registro |
-| user_id | INTEGER (FK) | Usuário que favoritou o filme |
-| movie_id | INTEGER (FK) | Filme marcado como favorito |
-| created_at | TIMESTAMP | Data de criação do favorito |
-| updated_at | TIMESTAMP | Data da última atualização |
+| user_id | INTEGER (FK) | Usuário |
+| movie_id | INTEGER (FK) | Filme |
+| created_at | TIMESTAMP | Data de criação |
+| updated_at | TIMESTAMP | Data da atualização |
 
-**Relacionamentos**
-
-- Pertence a um usuário.
-- Referencia um filme.
-- Representa um relacionamento **N:N entre usuários e filmes**.
+**Uso no sistema:**
+- `user_id`: identifica quem favoritou  
+- `movie_id`: identifica o filme favoritado  
+- usado para listar “meus favoritos”  
+- timestamps: controle de quando foi favoritado  
 
 ---
 
-### Tabela: rating
+### Tabela: ratings
 
-Armazena as avaliações que os usuários fazem dos filmes.
+Armazena as avaliações dos usuários.
 
 | Campo | Tipo | Descrição |
 |------|------|-----------|
-| id | INTEGER (PK) | Identificador da avaliação |
-| user_id | INTEGER (FK) | Usuário que realizou a avaliação |
-| movie_id | INTEGER (FK) | Filme avaliado |
-| rating | TINYINT | Nota atribuída ao filme (1 a 5) |
-| created_by | TIMESTAMP | Data de criação da avaliação |
-| updated_by | TIMESTAMP | Data da última atualização |
+| id | INTEGER (PK) | Identificador |
+| user_id | INTEGER (FK) | Usuário |
+| movie_id | INTEGER (FK) | Filme |
+| value | TINYINT | Nota (1 a 5) |
+| created_at | TIMESTAMP | Data de criação |
+| updated_at | TIMESTAMP | Data da atualização |
 
-**Relacionamentos**
-
-- Um usuário pode avaliar vários filmes.
-- Um filme pode receber várias avaliações.
-- Representa um relacionamento **N:N entre usuários e filmes**, com um atributo adicional (nota).
+**Uso no sistema:**
+- `user_id` + `movie_id`: define quem avaliou qual filme  
+- `value`: nota usada para cálculo de média  
+- usado na exibição de avaliações  
+- timestamps: controle de edição/criação  
 
 ---
 
-### Tabela: user_list
+### Tabela: movie_lists
 
-Armazena listas de filmes criadas pelos usuários.
+Listas de filmes criadas pelos usuários.
 
 | Campo | Tipo | Descrição |
 |------|------|-----------|
-| id | INTEGER (PK) | Identificador da lista |
-| user_id | INTEGER (FK) | Usuário que criou a lista |
-| title | VARCHAR(100) | Título da lista |
-| description | VARCHAR(255) | Descrição da lista |
-| visibility | DECIMAL(1) | Indica se a lista é pública ou privada |
-| sort_by | ENUM('a-z','z-a','rating') | Forma de ordenação dos filmes |
-| created_by | TIMESTAMP | Data de criação da lista |
-| update_by | TIMESTAMP | Data da última atualização |
+| id | INTEGER (PK) | Identificador |
+| user_id | INTEGER (FK) | Dono da lista |
+| title | VARCHAR(100) | Nome da lista |
+| description | VARCHAR(255) | Descrição |
+| visibility | BOOLEAN | Pública ou privada |
+| sort_by | ENUM('a-z','z-a','rating') | Ordenação |
+| created_at | TIMESTAMP | Data de criação |
+| updated_at | TIMESTAMP | Data da atualização |
 
-**Relacionamentos**
-
-- Cada lista pertence a um usuário.
-- Uma lista pode conter vários filmes.
+**Uso no sistema:**
+- `user_id`: vincula lista ao usuário  
+- `title`, `description`: exibidos na interface  
+- `visibility`: controla se outros usuários podem ver  
+- `sort_by`: define ordenação dos filmes na lista  
+- timestamps: controle de criação/edição  
 
 ---
 
-### Tabela: list_movie
+### Tabela: movie_list_items
 
-Tabela responsável por associar filmes às listas criadas pelos usuários.
+Relaciona filmes com listas.
 
 | Campo | Tipo | Descrição |
 |------|------|-----------|
-| id | INTEGER (PK) | Identificador do registro |
-| list_id | INTEGER (FK) | Lista que contém o filme |
-| movie_id | INTEGER (FK) | Filme presente na lista |
-| updated_by | TIMESTAMP | Data da última atualização |
+| id | INTEGER (PK) | Identificador |
+| movie_list_id | INTEGER (FK) | Lista |
+| movie_id | INTEGER (FK) | Filme |
+| created_at | TIMESTAMP | Data de criação |
+| updated_at | TIMESTAMP | Data da atualização |
 
-**Relacionamentos**
+**Uso no sistema:**
+- `movie_list_id`: identifica a lista  
+- `movie_id`: identifica o filme adicionado  
+- usado para montar o conteúdo das listas  
+- timestamps: controle de quando foi adicionado  
 
-- Pertence a uma lista.
-- Referencia um filme.
-- Representa um relacionamento **N:N entre listas e filmes**.
+---
 
 ### Tabela: comments
 
-Armazena os comentários feitos pelos usuários sobre filmes.  
-Essa tabela permite que os usuários compartilhem opiniões ou observações sobre um determinado filme.
+Comentários dos usuários sobre filmes.
 
 | Campo | Tipo | Descrição |
 |------|------|-----------|
-| id | INTEGER (PK) | Identificador único do comentário |
-| user_id | INTEGER (FK) | Usuário que realizou o comentário |
-| movie_id | INTEGER (FK) | Filme ao qual o comentário está associado |
-| comment | TEXT | Conteúdo textual do comentário |
-| created_at | TIMESTAMP | Data de criação do comentário |
-| updated_at | TIMESTAMP | Data da ultima atualização do comentário |
+| id | INTEGER (PK) | Identificador |
+| user_id | INTEGER (FK) | Usuário |
+| movie_id | INTEGER (FK) | Filme |
+| content | TEXT | Comentário |
+| created_at | TIMESTAMP | Data de criação |
+| updated_at | TIMESTAMP | Data da atualização |
 
-**Relacionamentos**
-
-- Cada comentário pertence a **um usuário**.
-- Cada comentário está associado a **um filme**.
-- Um usuário pode realizar **vários comentários**.
-- Um filme pode possuir **vários comentários**.
+**Uso no sistema:**
+- `user_id`: identifica quem comentou  
+- `movie_id`: filme associado ao comentário  
+- `content`: texto exibido na interface  
+- timestamps: ordenação e histórico dos comentários  
