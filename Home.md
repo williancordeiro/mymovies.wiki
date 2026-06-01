@@ -14,4 +14,5 @@ Saiba mais abaixo:
 4. Entrega final:  
 4.1 [Autenticação](https://github.com/williancordeiro/mymovies/wiki/4.1-%E2%80%90-Autentica%C3%A7%C3%A3o)  
 4.2 [CRUD](https://github.com/williancordeiro/mymovies/wiki/4.1-%E2%80%90-Autentica%C3%A7%C3%A3o)  
+4.3 [Upload de imagem](https://github.com/williancordeiro/mymovies/wiki/4.3-%E2%80%90-Galeria-de-Imagens) 
 5. [Mantenedores](https://github.com/williancordeiro/mymovies/wiki/2-%E2%80%90-Mantenedores)  
